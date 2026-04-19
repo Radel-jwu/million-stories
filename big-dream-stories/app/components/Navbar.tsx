@@ -36,9 +36,26 @@ export default function Navbar() {
       <nav className="max-w-7xl mx-auto px-6 flex items-center justify-between">
 
         {/* Logo */}
-        <Link href="/" className="flex items-center">
-            <span className="font-script text-2xl gold-text whitespace-nowrap">Big Dream Stories</span>
-        </Link>
+      <Link href="/" className="flex flex-col items-start leading-none gap-0.5">
+        <span
+          className="font-script gold-text whitespace-nowrap"
+          style={{ fontSize: "1.8rem", lineHeight: 1 }}
+        >
+          Big Dream
+        </span>
+        <div className="flex items-center gap-2 self-end">
+        <span
+          className="font-sans gold-text tracking-[0.3em] uppercase"
+          style={{ fontSize: "0.55rem", lineHeight: 1 }}
+        >
+          Stories
+        </span>
+        <div
+          className="h-px w-4"
+          style={{ background: "linear-gradient(135deg, #c9a84c, #e0c06a)" }}
+        />
+        </div>
+      </Link>
         {/* Desktop Nav */}
         <ul className="hidden md:flex items-center gap-10">
           {navLinks.map((link) => (
