@@ -74,8 +74,8 @@ export default function Home() {
           {/* Logo lockup */}
           <div className="flex flex-col items-center leading-none gap-1">
             <h1
-              className="font-script gold-text leading-none"
-              style={{ fontSize: "clamp(5rem, 14vw, 12rem)" }}
+              className="font-script gold-text leading-none whitespace-nowrap"
+              style={{ fontSize: "clamp(2.5rem, 11vw, 12rem)" }}
             >
               Big Dream
             </h1>
